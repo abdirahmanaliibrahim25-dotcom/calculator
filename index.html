@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   <link rel="manifest" href="manifest.json">
+   <style>
+        body {
+             font-family: "Roboto Condensed", sans-serif;
+             margin: 0;
+            }
+        
+        table {
+            width: 100%;
+            height: 70vh;
+             background: linear-gradient(180deg, #172135, #294674, #121c28);
+    
+            color: white;
+            font-family: "Roboto Condensed", sans-serif;
+        }
+        td { 
+            width: 25%;
+            text-align: center;
+                font-size: 40px;
+                
+        }
+        td:hover {
+             background: linear-gradient(45deg, #0b55cc, #293449);
+    
+            cursor: pointer;
+        }
+        #ordnung{
+            color: white;
+            font-size: 70px;
+            height: 30vh;
+             background: linear-gradient(180deg, #172135, #294674, #121c28);
+                display: flex;
+                justify-content: flex-end;
+                align-items: flex-end;
+                padding: 20px;
+                box-sizing: border-box;
+
+        } 
+        #gleich {
+            background: linear-gradient(45deg, #293449, #0b55cc);
+        }
+        #gleich:hover {
+            background: linear-gradient(45deg, #0b55cc, #293449);
+        }
+        .strich {
+            background: linear-gradient(135deg, #12171f, #0e48b2);
+        }
+    </style>
+</head>
+<body>
+    <div id="ordnung">
+        
+    </div>
+
+    <table>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="strich" onclick="clearScreen()">C</td>
+        </tr>
+        <tr>
+            <td onclick="display(7)">7</td>
+            <td onclick="display(8)">8</td>
+            <td onclick="display(9)">9</td>
+            <td class="strich" onclick="display('/')">/</td>
+        </tr>
+        <tr>
+            <td onclick="display(4)">4</td>
+            <td onclick="display(5)">5</td>
+            <td onclick="display(6)">6</td>
+            <td class="strich" onclick="display('*')">x</td>
+        </tr>
+        <tr>
+            <td onclick="display(1)">1</td>
+            <td onclick="display(2)">2</td>
+            <td onclick="display(3)">3</td>
+            <td class="strich" onclick="display('-')">-</td>
+        </tr>
+        <tr>
+            <td onclick="display(0)">0</td>
+            <td onclick="display('.')">.</td>
+            <td id="gleich" onclick="ergebnis()">=</td>
+            <td class="strich" onclick="display('+')">+</td>
+        </tr>
+    </table>
+    
+    <script src="rechner2.js"></script>
+    
+</body>
+</html>
